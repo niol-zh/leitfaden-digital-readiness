@@ -20,7 +20,17 @@ Grundlage sind das «Modell der Digital Readiness für Organisationen» aus der 
 - **Ein Vorhaben erfassen:** Die Projektleitung beschreibt ein digitales Vorhaben, schätzt die Dimensionen der Digital Readiness ein und gibt Empfehlungen an das Management.
 - **Die Digital Readiness der Organisation verfolgen:** Das Management sieht alle Vorhaben zusammen, wählt je Dimension Massnahmen für die Organisation und legt fest, wie sie kontrolliert werden. Das Ergebnis ist ein Steuerungsblatt.
 
-Beim ersten Aufruf sind fünf fiktive Beispielvorhaben einer Bank geladen. Sie dienen nur zur Veranschaulichung.
+## Beispielvorhaben
+
+Beim ersten Aufruf sind fünf Vorhaben bereits erfasst. **Es handelt sich um fiktive Beispiele** einer Bank, die die Verfasser zur Veranschaulichung erstellt haben. Sie beruhen nicht auf einer realen Organisation, und ihre Einschätzungen und Empfehlungen sind keine Ergebnisse der Arbeit:
+
+1. KI-Assistent für die Kundenberatung
+2. KI-gestützte Kreditvorprüfung
+3. KI-Überwachung von Transaktionen
+4. Digitale Kontoeröffnung für Firmenkunden
+5. Digitalisierung des Hypothekardossier-Archivs
+
+Die Beispiele lassen sich im Leitfaden ändern oder entfernen. Eigene Vorhaben können ergänzt werden. «Alles zurücksetzen» stellt den Stand mit den Beispielvorhaben wieder her.
 
 ## Nutzung und Daten
 
@@ -32,7 +42,7 @@ Beim ersten Aufruf sind fünf fiktive Beispielvorhaben einer Bank geladen. Sie d
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | Der Leitfaden (Version v2), unverändert aus der Abgabe der Masterarbeit |
+| `index.html` | Der Leitfaden (Version v2) aus der Abgabe der Masterarbeit. Für die Webseite ist nur zweierlei angepasst: die Versionsangabe heisst «Version v2» statt der internen Nummer «v7.2», und ein Hinweis kennzeichnet die Beispielvorhaben als fiktiv. |
 | `LICENSE` | Lizenz (alle Rechte vorbehalten) |
 | `.nojekyll` | Weist GitHub Pages an, die Datei ohne Jekyll auszuliefern |
 
