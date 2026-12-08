@@ -9,7 +9,7 @@ Interaktiver Leitfaden, der das Management dabei unterstützt, die Digital Readi
 Der Leitfaden ist das Artefakt der Masterarbeit «Digital Readiness» im Executive MBA der Universität St. Gallen (HSG):
 
 - Verfasser: Olivier Niklaus und Daniel Peyer
-- Referentin: Prof. Dr. Ulrike Baumöl
+- Betreut durch: Prof. Dr. Ulrike Baumöl
 - Methodischer Rahmen: Design Science Research
 
 Grundlage sind das «Modell der Digital Readiness für Organisationen» aus der Arbeit, eine systematische Literaturanalyse und zwei Runden von Experteninterviews. Hier veröffentlicht ist die **Version v2** (Stand 23.11.2026), also die Version nach der ersten Interviewrunde.
